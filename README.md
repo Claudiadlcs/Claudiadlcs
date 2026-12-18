@@ -5,54 +5,61 @@ Bridging the gap between **technology, data, and business strategy**. Passionate
 
 - 🌍 Based in **Madrid, Spain** (6-month immersion in **Dublin, Ireland** in 2026).
 - 🗣️ Languages: **Spanish** (Native) · **English** (B2).
-- 🌐 Portfolio: **[claudiadlcs.github.io/portafolio](https://claudiadlcs.github.io/portafolio)**
 - 💼 LinkedIn: **[claudia-de-la-cruz-santos](https://www.linkedin.com/in/claudia-de-la-cruz-santos/)**
 - 📫 Email: **claudiadelacruzsantos@gmail.com**
 
 ---
 
-### 🚀 Featured Projects
-
-- **BibliotecAI — Service Design & AI:** Redesigned a traditional library into an intelligent, accessible ecosystem using Design Thinking (Double Diamond), Journey Map, Service Blueprint & BMC. *Estimated impact: -40% search time & +12.5% 3-year cumulative ROI.*
-- **OLAP Cube Analysis — Excel & BI:** Multidimensional data modeling applying Drill Down, Roll Up & pivot tables to support strategic decision-making.
-- **MelodíaBase — Database Design (SQL & E/R):** Entity-Relationship (E/R) and relational modeling for a music database ensuring referential integrity and normalization.
-- **Personal Portfolio Website (EN/ES):** Editorial minimalist portfolio built with HTML, CSS, JavaScript & GitHub Pages — [claudiadlcs.github.io/portafolio](https://claudiadlcs.github.io/portafolio).
-
----
-
 ### 🛠️ Tech Stack & Tools
 
-**Data, BI & AI**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![BigQuery](https://img.shields.io/badge/Google_BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-MySQL_%7C_Oracle-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-OLAP_%7C_Pivot_Tables-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=google&logoColor=white)
+#### Development & Environments
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" /><br><sub><b>Java</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" /><br><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" /><br><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="Kotlin" /><br><sub><b>Kotlin</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" /><br><sub><b>Node.js</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React Native" /><br><sub><b>React Native</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" /><br><sub><b>Flutter</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" /><br><sub><b>HTML5</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" /><br><sub><b>CSS3</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" /><br><sub><b>Postman</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" /><br><sub><b>VS Code</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=visualstudio" width="48" height="48" alt="Visual Studio" /><br><sub><b>Visual Studio</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=idea" width="48" height="48" alt="IntelliJ IDEA" /><br><sub><b>IntelliJ</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=androidstudio" width="48" height="48" alt="Android Studio" /><br><sub><b>Android Studio</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=pycharm" width="48" height="48" alt="PyCharm" /><br><sub><b>PyCharm</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" /><br><sub><b>GitHub</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /><br><sub><b>Git</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=latex" width="48" height="48" alt="LaTeX" /><br><sub><b>LaTeX</b></sub></td>
+  </tr>
+</table>
 
-**Process, CRM & Strategy**  
-![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
-![NetSuite](https://img.shields.io/badge/Oracle_NetSuite-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Celonis](https://img.shields.io/badge/Celonis-Process_Mining-000000?style=flat-square)
-![BPMN](https://img.shields.io/badge/BPMN_2.0-AS--IS_%2F_TO--BE-1A1A1A?style=flat-square)
-![Draw.io](https://img.shields.io/badge/Draw.io-F08705?style=flat-square&logo=diagramsdotnet&logoColor=white)
-![Lucidchart](https://img.shields.io/badge/Lucidchart-F96B13?style=flat-square)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+#### Data, BI & AI
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" /><br><sub><b>Python</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" /><br><sub><b>MySQL</b></sub></td>
+    <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="44" height="44" alt="Oracle" /><br><sub><b>Oracle DB</b></sub></td>
+    <td align="center" width="90"><img src="https://img.icons8.com/color/96/power-bi.png" width="44" height="44" alt="Power BI" /><br><sub><b>Power BI</b></sub></td>
+    <td align="center" width="90"><img src="https://img.icons8.com/color/96/microsoft-excel-2019.png" width="44" height="44" alt="Excel" /><br><sub><b>Excel (OLAP)</b></sub></td>
+    <td align="center" width="90"><img src="https://img.icons8.com/color/96/google-analytics.png" width="44" height="44" alt="Google Analytics" /><br><sub><b>Analytics</b></sub></td>
+  </tr>
+</table>
 
-**Development & Environments**  
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
-![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+#### Process, CRM & Strategy
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://img.icons8.com/color/96/hubspot.png" width="44" height="44" alt="HubSpot" /><br><sub><b>HubSpot</b></sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=notion" width="48" height="48" alt="Notion" /><br><sub><b>Notion</b></sub></td>
+    <td align="center" width="90"><img src="https://img.icons8.com/color/96/drawio.png" width="44" height="44" alt="Draw.io" /><br><sub><b>Draw.io</b></sub></td>
+    <td align="center" width="90"><img src="https://img.shields.io/badge/NetSuite-F80000?style=flat-square" height="22" alt="Oracle NetSuite" /><br><sub><b>NetSuite</b></sub></td>
+    <td align="center" width="90"><img src="https://img.shields.io/badge/Celonis-000000?style=flat-square" height="22" alt="Celonis" /><br><sub><b>Celonis</b></sub></td>
+    <td align="center" width="90"><img src="https://img.shields.io/badge/BPMN_2.0-1A1A1A?style=flat-square" height="22" alt="BPMN 2.0" /><br><sub><b>AS-IS / TO-BE</b></sub></td>
+  </tr>
+</table>
