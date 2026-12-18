@@ -55,11 +55,10 @@ Bridging the gap between **technology, data, and business strategy**. Passionate
 #### Process, CRM & Strategy
 <table>
   <tr>
-    <td align="center" width="90"><img src="https://img.icons8.com/color/96/hubspot.png" width="44" height="44" alt="HubSpot" /><br><sub><b>HubSpot</b></sub></td>
+    <td align="center" width="90"><img src="hubspot.png" width="44" height="44" alt="HubSpot" /><br><sub><b>HubSpot</b></sub></td>
     <td align="center" width="90"><img src="https://skillicons.dev/icons?i=notion" width="48" height="48" alt="Notion" /><br><sub><b>Notion</b></sub></td>
-    <td align="center" width="90"><img src="https://img.icons8.com/color/96/drawio.png" width="44" height="44" alt="Draw.io" /><br><sub><b>Draw.io</b></sub></td>
-    <td align="center" width="90"><img src="https://img.shields.io/badge/NetSuite-F80000?style=flat-square" height="22" alt="Oracle NetSuite" /><br><sub><b>NetSuite</b></sub></td>
-    <td align="center" width="90"><img src="https://img.shields.io/badge/Celonis-000000?style=flat-square" height="22" alt="Celonis" /><br><sub><b>Celonis</b></sub></td>
-    <td align="center" width="90"><img src="https://img.shields.io/badge/BPMN_2.0-1A1A1A?style=flat-square" height="22" alt="BPMN 2.0" /><br><sub><b>AS-IS / TO-BE</b></sub></td>
+    <td align="center" width="90"><img src="drawio.png" width="44" height="44" alt="Draw.io" /><br><sub><b>Draw.io</b></sub></td>
+    <td align="center" width="90"><img src="netsuite.png" width="44" height="44" alt="Oracle NetSuite" /><br><sub><b>NetSuite</b></sub></td>
+    <td align="center" width="90"><img src="celonis.png" width="44" height="44" alt="Celonis" /><br><sub><b>Celonis</b></sub></td>
   </tr>
 </table>
